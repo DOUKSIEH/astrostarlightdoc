@@ -162,8 +162,10 @@ export default defineConfig({
 					{
 						label: "Systèmes & Réseaux",
 						items: [
-						{ label: "Les réseaux...", slug: "guides/sysnet/reseaux" },
+						{ label: "Les réseaux informatiques", slug: "guides/sysnet/reseaux" },
+						{ label: "Architecture & Sécurité Réseau", slug: "guides/cloud/architecture-reseaux" },
 						{ label: "Linux Administration Système", slug: "guides/sysnet/adminsys" },
+						
 						],
 					},
 					{
