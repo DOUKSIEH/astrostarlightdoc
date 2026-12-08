@@ -6,7 +6,7 @@ description: "Guide technique et pédagogique consacré à la conception,
   segmentation, VPN, supervision, résilience et résolution
   des incidents en environnement de production."
 created: "2026-04-24"
-updated: "2026-04-27"
+updated: "2026-12-08"
 locales: "fr"
 author:
   name: "Douksieh IH"
